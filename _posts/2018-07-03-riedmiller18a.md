@@ -48,6 +48,7 @@ author:
   family: Degrave
 - given: Tom
   family: Wiele
+  prefix: van de
 - given: Vlad
   family: Mnih
 - given: Nicolas
