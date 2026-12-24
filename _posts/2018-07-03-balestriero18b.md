@@ -39,12 +39,12 @@ editor:
   family: Dy
 - given: Andreas
   family: Krause
-bibtex_author: Balestriero, Randall and richard baraniuk
+bibtex_author: Balestriero, Randall and Baraniuk, Richard
 author:
 - given: Randall
   family: Balestriero
-- given: ''
-  family: baraniuk
+- given: Richard
+  family: Baraniuk
 date: 2018-07-03
 container-title: Proceedings of the 35th International Conference on Machine Learning
 genre: inproceedings
