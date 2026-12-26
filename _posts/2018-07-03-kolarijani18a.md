@@ -19,7 +19,7 @@ abstract: Ordinary differential equations, and in general a dynamical system vie
   input. Given a user-defined scalar $\alpha$, it is shown that the proposed control
   input steers the state trajectories to the global optimizer of a desired objective
   function with a guaranteed rate of convergence $\mathcal{O}(e^{-\alpha t})$. Our
-  framework requires that the objective function satisfies the so called Polyak–{Ł}ojasiewicz
+  framework requires that the objective function satisfies the so called Polyak–Łojasiewicz
   inequality. Furthermore, a discretization method is introduced such that the resulting
   discrete dynamical system possesses an exponential rate of convergence.
 layout: inproceedings
